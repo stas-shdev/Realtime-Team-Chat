@@ -1,0 +1,36 @@
+.customScrollbar {
+  height: 100%;
+}
+
+.customScrollbar {
+  margin: 0 3px 0 0
+}
+
+
+.simplebar-scrollbar {
+  padding: 0 3px;
+}
+
+.simplebar-scrollbar::before{
+  background-color: rgb(104, 104, 104);
+  border-radius: 50px;
+  opacity: 0;
+  transform: scaleY(.5);
+  transition: all .5s;
+}
+
+[data-scrolling='false'] .simplebar-scrollbar::before{
+  transition: all .5s;
+}
+
+[data-scrolling='false'] .simplebar-scrollbar:hover::before {
+  opacity: 1;
+  transform: scaleY(1);
+  transition: all .5s;
+}
+
+[data-scrolling='true'] .simplebar-scrollbar:before {
+  opacity: 1;
+  transform: scaleY(1);
+  transition: all .5s;
+}

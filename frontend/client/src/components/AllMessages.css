@@ -1,0 +1,10 @@
+.allMessages {
+  background-color: rgb(10, 10, 10);
+  height: 80vh;
+  width: 100%;
+  position: relative;
+}
+
+.messages-box {
+  padding-right: 4px;
+}

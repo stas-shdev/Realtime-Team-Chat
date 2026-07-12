@@ -1,0 +1,16 @@
+.chatsWrapper {
+  width: 100%;
+  background-color: rgb(22, 22, 22);
+  height: 90vh;
+  padding: 10px 0;
+}
+
+.chatsBox {
+  height: 100%;
+  padding: 0 3px;
+}
+/* 
+.customScrollbar .simplebar-scrollbar::before{
+  background-color: red;
+} */
+

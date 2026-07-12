@@ -1,0 +1,26 @@
+.interlocuterInfo{
+  width: 100%;
+  height: 10vh;
+  background-color: rgb(15,15,15);
+  display: flex;
+  align-content: center;
+}
+.interlocuterInfo_imageBox{
+  box-shadow:inset -30px 0 200px 10px rgb(15,15,15);
+  width: 10vh;
+  overflow: hidden;
+}
+.interlocuterInfo_imageBox img{
+  height: 100%;
+}
+.interlocuterInfo_text{
+  display: flex;
+  align-items:center;
+  padding-left: 20px;
+}
+h2{
+  color:white;
+  font-weight: bold;
+  font-size: 1.4em;
+  font-family: Arial, Helvetica, sans-serif;
+}

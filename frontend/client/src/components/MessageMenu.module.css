@@ -1,0 +1,14 @@
+.redBox{
+  width:auto;
+  height: auto;
+  background-color: rgb(15,15,15);
+  position: absolute;
+  z-index: 3;
+  color: white;
+}
+.button{
+  padding: 10px 25px;
+  font-weight: bold;
+  border-bottom: 1px solid rgb(61, 61, 61);
+  cursor: pointer;
+}

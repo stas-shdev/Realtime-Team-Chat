@@ -1,0 +1,19 @@
+.customTextarea {
+  resize: none;
+  outline: none;
+  background-color: transparent;
+  color:white;
+  height: auto;
+  width: 100%;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.customTextarea::-webkit-scrollbar {
+  display: none;
+}
+
+.customTextarea {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

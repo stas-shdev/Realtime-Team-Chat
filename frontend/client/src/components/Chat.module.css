@@ -1,0 +1,50 @@
+.chatWidget {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  border: 3.5px rgb(48, 48, 48) solid;
+  /* border: 3.5px rgb(34, 34, 34) solid; */
+  border-radius: 10px;
+  overflow: hidden;
+  transition: all .5s ease-in-out;
+  scale: 0.95;
+  background-color: rgb(22, 22, 22);
+    /* background-color: rgb(34, 34, 34); */
+}
+
+.chatWidget:hover{
+  background-color: rgb(48, 48, 48);
+}
+.chatWidget:hover .lastMessageText{
+  color: white;
+}
+.imageBox {
+  overflow: hidden;
+  height: 70px;
+  width: 70px;
+}
+
+.image {
+  overflow: hidden;
+  height: 100%;
+}
+
+.contentBox {
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.usernameText {
+  font-weight: 600;
+  color: white;
+  font-family: sans-serif;
+  font-size: 1.1em;
+}
+
+.lastMessageText {
+  font-weight: 100;
+  color: rgb(78, 78, 78);
+  font-family: sans-serif;
+  transition: all .5s ease-in-out;
+}

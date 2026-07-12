@@ -1,0 +1,16 @@
+.sendMessageWrap{
+  background-color: rgb(10,10,10);
+  height: 10vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.sendMessage{
+  width: 80%;
+  height: 60%;
+  background-color: rgb(92,92,92);
+  padding: 20px;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+}
